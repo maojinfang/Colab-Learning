@@ -7,9 +7,9 @@
 ## 🚀 在线体验 (一键运行)
 
 点击下方按钮，直接在 Google Colab 中运行本项目，无需配置本地环境：
-[![Open In Colab](https://colab.research.google.com/github/maojinfang/Colab-Learning/blob/main/%E2%80%9CYOLO26.ipynb)]
 
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maojinfang/Colab-Learning/blob/main/%E2%80%9CYOLO26.ipynb)
 ## 📸 效果展示
 
 (这里可以粘贴你之前在 Colab 里跑出来的齐达内或者你自己照片的截图，直接 Ctrl+V 粘贴进编辑框即可)
